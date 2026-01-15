@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="git_neaps_neapsauth" />
+        <module name="neaps-auth-service" />
+        <module name="AUTH_SERVICE" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="AUTH_SERVICE" options="-parameters" />
+      <module name="git_neaps_neapsauth" options="-parameters" />
+      <module name="neaps-auth-service" options="-parameters" />
+    </option>
+  </component>
+</project>
